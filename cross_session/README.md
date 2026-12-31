@@ -32,7 +32,7 @@ In each of 24 fictional stories, the user changes an agreed code in conversation
 | 筆數提醒 | `count_notice` |
 | 直接附上 | `attach_records` |
 
-**Table 2** combines two states: needless searches are with no new records, tokens and seconds with 200.
+**Table 2** combines two states: needless searches are with no new records, tokens and seconds with 200. `search_rule` was not run with no new records. Its value there is a reference taken from `changed_12`, because what the agent sees before it decides whether to search is identical in the two states.
 
 **Table S4, "Recovered by"**: the share of the gap between `summary_only` and `attach_records` that an approach closes, (approach − summary only) / (attach records − summary only). It is not computed when that gap is below 20 points.
 
@@ -52,6 +52,7 @@ In each of 24 fictional stories, the user changes an agreed code in conversation
 | Search tool | Matches pairs of neighboring Chinese characters and whole codes, ranks by overlap, and returns at most five records |
 | Added by the programs | Codex: three built-in resource tools, and the run time before each tool result. Claude Code: two fixed lines before the system prompt |
 | Story check | Two AI readers who had not seen the design read all stories. The stories were revised after the first; the second required no changes |
+| Correct answer | A reply that names only the correct code counts as correct. If it also names another code, both raters must have marked the correct one as the code given as current. This applies to 526 of the 864 replies |
 | Ratings | Two Claude raters for every reply, given in random order without model or condition. Neither saw the other's ratings |
 | Intervals | Counts: 95% exact binomial. Differences: 95% bootstrap over stories, 20,000 draws. When all 24 results are equal, the bootstrap interval shrinks to a point; that does not mean there is no uncertainty |
 | Rounding | Halves are rounded up |
