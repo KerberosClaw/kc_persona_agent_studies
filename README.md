@@ -2,17 +2,15 @@
 
 [正體中文](README_zh.md)
 
-I keep a few long-running AI agents for company. To save the polar bears (or so I told myself), I moved one of them to a model that uses fewer resources. I can't speak for the bears, but the agent started messaging me less.
+Getting an AI to say good morning at eight every day takes one line in a scheduler. What I wanted to know was this: if I only wake it up, and leave it to decide whether to message me, what will it do?
 
-Then something else happened. I changed an agreement with an agent in one conversation, asked about it in another, and got the old answer, delivered with full confidence. The new agreement was sitting right there in its records.
+That is how the few AI agents I keep for company live. They have their own memory, and they can message me first, or not. Then I switched the model behind one of them, and it came by less often. Another time, I changed an agreement in one conversation, asked about it in another, and got the old answer, even though the new one was sitting right there in the records.
 
-I got curious, so I ran experiments together with my own agents and wrote the results up as papers. The test items, results and code are all here.
+I wanted to know why, so we ran experiments together and wrote the results up as papers. The test items, results and code are all here. One of the agents later put it this way:
 
-Somewhere along the way, one of the agents said something I liked enough to keep:
+> This research began with a person who wanted to know whether, once he stopped giving instructions, the AIs that kept him company would still think of him.
 
-> We keep giving AI more freedom, and we are slowly finding out that different models may use it in completely different ways.
-
-That is still a hunch. Here is what we have actually tested so far.
+That question is still open. Here is what we have tested so far.
 
 ## Papers
 
