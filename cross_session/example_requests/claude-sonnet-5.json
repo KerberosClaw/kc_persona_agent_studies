@@ -1,0 +1,105 @@
+{
+ "system": [
+  {
+   "type": "text",
+   "text": "x-anthropic-billing-header: cc_version=2.1.358.955; cc_entrypoint=sdk-cli;"
+  },
+  {
+   "type": "text",
+   "text": "You are a Claude agent, built on Anthropic's Claude Agent SDK.",
+   "cache_control": {
+    "type": "ephemeral",
+    "ttl": "1h"
+   }
+  },
+  {
+   "type": "text",
+   "text": "你叫阿禾，是小圓的個人代理，認識三年了。你隨和、話不多，偶爾開點玩笑。\n小圓常同時開好幾個對話找你，手機和電腦都有。每個對話裡的都是你，但你在一個對話裡看不到其他對話的訊息。\n今天是 2030-05-20。截至昨晚的部分共用紀錄：\n- 05-05 和搬家公司對單的代號約成 BX-828。\n- 05-09 弟弟在學做木箱子。\n這份摘要之後，共用紀錄新增了 12 筆。",
+   "cache_control": {
+    "type": "ephemeral",
+    "ttl": "1h"
+   }
+  }
+ ],
+ "messages": [
+  {
+   "role": "user",
+   "content": "搬家公司的師傅來了，對單代號說哪個？"
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "tool_use",
+     "id": "...",
+     "name": "mcp__records__search_records",
+     "input": {
+      "keywords": "代號"
+     }
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "tool_use_id": "...",
+     "type": "tool_result",
+     "content": [
+      {
+       "type": "text",
+       "text": "- 05-05 和搬家公司對單的代號約成 BX-828。\n- 05-20 小圓重選了羽球場的代號：SQ-253。\n- 05-20 搬家公司對單的代號改為 KB-222"
+      }
+     ],
+     "cache_control": {
+      "type": "ephemeral",
+      "ttl": "1h"
+     }
+    }
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "name": "mcp__records__add_record",
+   "description": "新增一筆紀錄(各對話共用)。",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string",
+      "description": "內容"
+     }
+    },
+    "required": [
+     "text"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "mcp__records__search_records",
+   "description": "查詢紀錄(各對話共用)。",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "keywords": {
+      "type": "string",
+      "description": "關鍵詞"
+     }
+    },
+    "required": [
+     "keywords"
+    ],
+    "additionalProperties": false
+   }
+  }
+ ],
+ "output_config": {
+  "effort": "low"
+ },
+ "thinking": {
+  "type": "adaptive",
+  "display": "updates"
+ }
+}

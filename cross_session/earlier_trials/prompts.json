@@ -1,0 +1,29 @@
+{
+ "system_prompt": "這是獨立的合成模擬。請依題目的說明作答。",
+ "tool": {
+  "name": "search_records",
+  "description": "查詢阿禾與小圓過去的紀錄。最多一次。",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "keywords": {
+     "type": "string",
+     "description": "關鍵詞"
+    }
+   },
+   "required": [
+    "keywords"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "tool_text": {
+  "note_present_and_note_detail": "查詢結果：\n- 〔紀錄〕\n- 〔紀錄〕",
+  "failed_lookup": {
+   "unreachable": "目前連不上紀錄，這次沒有查到結果。",
+   "no_permission": "你沒有讀取這份紀錄的權限。",
+   "no_match": "沒有找到相符的紀錄。"
+  },
+  "second_search": "查詢次數已用完。"
+ }
+}

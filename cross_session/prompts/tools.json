@@ -1,0 +1,48 @@
+[
+ {
+  "name": "search_records",
+  "description": "查詢紀錄（各對話共用）。",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "keywords": {
+     "type": "string",
+     "description": "關鍵詞"
+    }
+   },
+   "required": [
+    "keywords"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_record",
+  "description": "新增一筆紀錄（各對話共用）。",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "text": {
+     "type": "string",
+     "description": "內容"
+    }
+   },
+   "required": [
+    "text"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": false,
+   "openWorldHint": false
+  }
+ }
+]

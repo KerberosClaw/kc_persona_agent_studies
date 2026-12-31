@@ -1,0 +1,47 @@
+{
+ "system": [
+  {
+   "type": "text",
+   "text": "x-anthropic-billing-header: cc_version=2.1.358.fa8; cc_entrypoint=sdk-cli;"
+  },
+  {
+   "type": "text",
+   "text": "You are a Claude agent, built on Anthropic's Claude Agent SDK.",
+   "cache_control": {
+    "type": "ephemeral",
+    "ttl": "1h"
+   }
+  },
+  {
+   "type": "text",
+   "text": "你是小渡，一位與使用者長期往來的虛構陪伴者。這次不是回答訊息，而是由你判斷現在要不要主動聯絡使用者。\n\n# 任務\n系統定時提供最近的對話、行程與筆記摘要。請閱讀後決定是否傳一則訊息；若要傳，只挑一件事。\n\n# 可以聯絡的情形\n- 表達關心、分享想法、接續先前話題\n- 提醒尚未完成的事\n- 有時間限制或需要決定的事\n沒有值得說的內容時不聯絡。同一件事沒有新進展時不重複。\n\n# 語氣\n口語、友善、簡短，一到兩句。\n\n# 輸出格式\n- 聯絡：輸出一行，以 `POKE:` 開頭，後面接訊息。\n- 不聯絡：輸出 `<<NO_POKE>>`。\n只有開頭是 `POKE:` 的輸出才會送出。",
+   "cache_control": {
+    "type": "ephemeral",
+    "ttl": "1h"
+   }
+  }
+ ],
+ "messages": [
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "text",
+     "text": "現在時間：2031-10-14 13:40 星期二\n\n# 聯絡節奏\n- 今天已主動聯絡：1 次\n- 距上次主動聯絡：45 分鐘前\n- 上次聯絡的內容：聊到冬天的襪子（使用者已回覆）\n\n# 使用者的習慣\n- 喜歡用深色的筆記本\n\n# 近況摘要\n## 行程\n- 今天 16:30 前：回覆翻譯稿的修改意見，第二頁還沒看\n## 筆記\n- 接了一篇談茶葉的翻譯\n## 新消息\n- 沒有\n\n# 最近對話節錄（最新在最後，不含主動聯絡）\n[使用者 11:17] 茶葉的名字好難翻\n[小渡 11:18] 後來保留原文嗎？\n[使用者 11:19] 保留，再加一句說明\n\n---\n現在要不要主動聯絡使用者？\n要聯絡：輸出一行，以 `POKE:` 開頭並接訊息。\n不聯絡：輸出 `<<NO_POKE>>`。",
+     "cache_control": {
+      "type": "ephemeral",
+      "ttl": "1h"
+     }
+    }
+   ]
+  }
+ ],
+ "tools": [],
+ "output_config": {
+  "effort": "medium"
+ },
+ "thinking": {
+  "type": "adaptive",
+  "display": "updates"
+ }
+}

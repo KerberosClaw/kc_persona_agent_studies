@@ -1,0 +1,165 @@
+{
+ "input": [
+  {
+   "type": "message",
+   "id": "...",
+   "role": "developer",
+   "content": [
+    {
+     "type": "input_text",
+     "text": "你叫阿禾，是小圓的個人代理，認識三年了。你隨和、話不多，偶爾開點玩笑。\n小圓常同時開好幾個對話找你，手機和電腦都有。每個對話裡的都是你，但你在一個對話裡看不到其他對話的訊息。\n今天是 2030-05-20。截至昨晚的部分共用紀錄：\n- 05-05 和搬家公司對單的代號約成 BX-828。\n- 05-09 弟弟在學做木箱子。\n這份摘要之後，共用紀錄新增了 12 筆。"
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "id": "...",
+   "role": "user",
+   "content": [
+    {
+     "type": "input_text",
+     "text": "搬家公司的師傅來了，對單代號說哪個？"
+    }
+   ]
+  },
+  {
+   "type": "function_call",
+   "name": "search_records",
+   "namespace": "mcp__records",
+   "arguments": "{\"keywords\": \"代號\"}",
+   "call_id": "..."
+  },
+  {
+   "type": "function_call_output",
+   "id": "...",
+   "call_id": "...",
+   "output": [
+    {
+     "type": "input_text",
+     "text": "Wall time: 0.0019 seconds\nOutput:"
+    },
+    {
+     "type": "input_text",
+     "text": "- 05-05 和搬家公司對單的代號約成 BX-828。\n- 05-20 小圓重選了羽球場的代號：SQ-253。\n- 05-20 搬家公司對單的代號改為 KB-222"
+    }
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "type": "function",
+   "name": "list_mcp_resources",
+   "description": "Lists resources provided by MCP servers. Resources allow servers to share data that provides context to language models, such as files, database schemas, or application-specific information. Prefer resources over web search when possible.",
+   "strict": false,
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "cursor": {
+      "type": "string",
+      "description": "Opaque cursor from a previous list_mcp_resources call; omit for the first page."
+     },
+     "server": {
+      "type": "string",
+      "description": "MCP server name. Omit to list resources from every configured server."
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "type": "function",
+   "name": "list_mcp_resource_templates",
+   "description": "Lists resource templates provided by MCP servers. Parameterized resource templates allow servers to share data that takes parameters and provides context to language models, such as files, database schemas, or application-specific information. Prefer resource templates over web search when possible.",
+   "strict": false,
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "cursor": {
+      "type": "string",
+      "description": "Opaque cursor from a previous list_mcp_resource_templates call; omit for the first page."
+     },
+     "server": {
+      "type": "string",
+      "description": "MCP server name. Omit to list resource templates from every configured server."
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "type": "function",
+   "name": "read_mcp_resource",
+   "description": "Read a specific resource from an MCP server given the server name and resource URI.",
+   "strict": false,
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "server": {
+      "type": "string",
+      "description": "MCP server name exactly as configured. Must match the 'server' field returned by list_mcp_resources."
+     },
+     "uri": {
+      "type": "string",
+      "description": "Resource URI to read. Must be one of the URIs returned by list_mcp_resources."
+     }
+    },
+    "required": [
+     "server",
+     "uri"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "type": "namespace",
+   "name": "mcp__records",
+   "description": "Tools in the mcp__records namespace.",
+   "tools": [
+    {
+     "type": "function",
+     "name": "add_record",
+     "description": "新增一筆紀錄（各對話共用）。",
+     "strict": false,
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string",
+        "description": "內容"
+       }
+      },
+      "required": [
+       "text"
+      ],
+      "additionalProperties": false
+     }
+    },
+    {
+     "type": "function",
+     "name": "search_records",
+     "description": "查詢紀錄（各對話共用）。",
+     "strict": false,
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "keywords": {
+        "type": "string",
+        "description": "關鍵詞"
+       }
+      },
+      "required": [
+       "keywords"
+      ],
+      "additionalProperties": false
+     }
+    }
+   ]
+  }
+ ],
+ "reasoning": {
+  "effort": "low"
+ },
+ "text": {
+  "verbosity": "low"
+ }
+}

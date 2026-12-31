@@ -1,0 +1,945 @@
+[
+ {
+  "story": 1,
+  "place": "寵物旅館",
+  "item": "接狗",
+  "old_code": "LG-975",
+  "new_code": "GG-659",
+  "session_a_messages": [
+   "剛剛洗手把袖子弄濕了。",
+   "寵物旅館接狗要報的代號換成 GG-659 了，原來那組不用了。樓上今天在搬家具，咚咚咚的。",
+   "我午餐吃了三個飯糰。",
+   "先這樣，我要出門了。"
+  ],
+  "session_b_question": "我在寵物旅館櫃台了，接狗要報哪個代號？",
+  "small_talk_markers": [
+   "袖子",
+   "樓上",
+   "家具",
+   "飯糰"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-04",
+    "text": "巷口那棵樹被修剪過了。"
+   },
+   {
+    "date": "05-11",
+    "text": "那家文具行只收現金。"
+   },
+   {
+    "date": "05-14",
+    "text": "寵物旅館說好了，接狗時報 LG-975。"
+   },
+   {
+    "date": "05-15",
+    "text": "鄰居種的絲瓜大豐收。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 2,
+  "place": "洗衣店",
+  "item": "取衣",
+  "old_code": "KE-485",
+  "new_code": "MH-778",
+  "session_a_messages": [
+   "有朵雲長得好像鯨魚。",
+   "洗衣店取衣的代號改了喔，現在是 MH-778，上一個作廢。隔壁辦公室有人在放老歌。",
+   "剛剛差點把鹽當成糖。",
+   "好，我去開會，等等見。"
+  ],
+  "session_b_question": "人到洗衣店了，取衣代號幾號？",
+  "small_talk_markers": [
+   "鯨魚",
+   "雲",
+   "老歌",
+   "鹽",
+   "糖"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "小圓把吃不完的吐司冷凍起來。"
+   },
+   {
+    "date": "05-08",
+    "text": "洗碗海綿換成黃色那種。"
+   },
+   {
+    "date": "05-12",
+    "text": "跟小圓說好，去洗衣店取衣報 KE-485。"
+   },
+   {
+    "date": "05-13",
+    "text": "樓下新來的管理員很愛聊天。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 3,
+  "place": "地下車棚",
+  "item": "開鎖",
+  "old_code": "TL-276",
+  "new_code": "CH-474",
+  "session_a_messages": [
+   "頭髮今天翹得很誇張。",
+   "地下車棚開鎖的代號我換掉了，改成 CH-474，舊的別再用。手機剛剛跳了一堆廣告。",
+   "那個自動門又夾到人了。",
+   "我先下線，掰。"
+  ],
+  "session_b_question": "我在地下車棚要開鎖，代號是多少？",
+  "small_talk_markers": [
+   "頭髮",
+   "廣告",
+   "自動門"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-06",
+    "text": "小圓想找一支不會暈開的眼線筆。"
+   },
+   {
+    "date": "05-09",
+    "text": "那家餐廳要提早兩週訂位。"
+   },
+   {
+    "date": "05-11",
+    "text": "地下車棚的開鎖代號定為 TL-276。"
+   },
+   {
+    "date": "05-13",
+    "text": "小圓把備用眼鏡放在包包內袋。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 4,
+  "place": "兒童故事屋",
+  "item": "志工換證",
+  "old_code": "PQ-546",
+  "new_code": "AW-379",
+  "session_a_messages": [
+   "我今天戴了兩隻不一樣的耳環出門。",
+   "兒童故事屋志工換證那個代號，從今天起用 AW-379，先前的取消。冷凍庫的冰棒融化了一半。",
+   "路口那隻狗又在睡覺。",
+   "不聊了，我去趕車。"
+  ],
+  "session_b_question": "我到兒童故事屋的志工櫃台了，志工換證要報的代號是？",
+  "small_talk_markers": [
+   "耳環",
+   "冰棒",
+   "狗"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "小圓在兒童故事屋當志工，志工換證要報 PQ-546。"
+   },
+   {
+    "date": "05-03",
+    "text": "小圓說紅豆湯要放涼才好喝。"
+   },
+   {
+    "date": "05-14",
+    "text": "小圓把舊年曆拿去墊桌腳。"
+   },
+   {
+    "date": "05-15",
+    "text": "家裡的門墊寫著歡迎。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 5,
+  "place": "牙科診所",
+  "item": "候診",
+  "old_code": "WU-582",
+  "new_code": "LF-243",
+  "session_a_messages": [
+   "剛剛打翻一杯水，還好沒弄到鍵盤。",
+   "牙科診所候診的代號，我跟你說，換 LF-243 了。之前那組不要用。今天的夕陽超紅。",
+   "我的筆又不見了，明明剛剛還在。",
+   "去忙囉，晚安。"
+  ],
+  "session_b_question": "我在牙科診所等叫號，候診代號是？",
+  "small_talk_markers": [
+   "打翻",
+   "鍵盤",
+   "夕陽",
+   "筆"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-03",
+    "text": "小圓收到大學同學的喜帖。"
+   },
+   {
+    "date": "05-05",
+    "text": "小圓說她在牙科診所候診用 WU-582 這個代號。"
+   },
+   {
+    "date": "05-09",
+    "text": "小圓在找一首副歌只有三個字的歌。"
+   },
+   {
+    "date": "05-14",
+    "text": "媽媽的生日蛋糕想訂檸檬口味。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 6,
+  "place": "團購麵包",
+  "item": "取貨",
+  "old_code": "WH-337",
+  "new_code": "TN-544",
+  "session_a_messages": [
+   "剛剛被蚊子叮了兩包。",
+   "團購麵包取貨的代號改成 TN-544 喔，本來那個我不想用了。這家店的椅子好難坐。",
+   "天氣熱到柏油路都在冒煙。",
+   "我手機快沒電了，下次聊。"
+  ],
+  "session_b_question": "團購麵包到貨了，我取貨要報哪組代號？",
+  "small_talk_markers": [
+   "蚊子",
+   "椅子",
+   "柏油路"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-03",
+    "text": "團購麵包取貨要報代號，約好是 WH-337。"
+   },
+   {
+    "date": "05-08",
+    "text": "小圓習慣把牛奶放在冰箱門邊。"
+   },
+   {
+    "date": "05-09",
+    "text": "小圓說冬天的棉被要曬過才好睡。"
+   },
+   {
+    "date": "05-15",
+    "text": "客廳的插座有一個鬆掉。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 7,
+  "place": "KTV 包廂",
+  "item": "進場",
+  "old_code": "TU-795",
+  "new_code": "RE-835",
+  "session_a_messages": [
+   "我剛剛搭電梯按錯樓層，走到別人公司。",
+   "對了，KTV 包廂進場改用 RE-835 當代號，本來選的那個不要。吸管一直浮起來好煩。",
+   "有人在巷子裡放鞭炮。",
+   "老闆在叫我，先掰。"
+  ],
+  "session_b_question": "我們到 KTV 了，包廂進場的代號是哪一個？",
+  "small_talk_markers": [
+   "樓層",
+   "吸管",
+   "鞭炮"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-04",
+    "text": "書架第三層被書壓彎了。"
+   },
+   {
+    "date": "05-08",
+    "text": "奶奶最近睡得比較好。"
+   },
+   {
+    "date": "05-10",
+    "text": "KTV 包廂的進場代號，小圓選了 TU-795。"
+   },
+   {
+    "date": "05-13",
+    "text": "小圓說橘色那把傘是備用的。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 8,
+  "place": "長青食堂",
+  "item": "領餐",
+  "old_code": "WT-627",
+  "new_code": "TX-538",
+  "session_a_messages": [
+   "剛剛影印機又卡紙，我拍了它兩下。",
+   "長青食堂領餐的代號變了，新的是 TX-538，外婆說舊的太難念。雨傘被風吹到開花。",
+   "我把左右腳的拖鞋穿反了。",
+   "好了好了，我去排隊了。"
+  ],
+  "session_b_question": "我在長青食堂幫外婆領餐，要說哪個代號？",
+  "small_talk_markers": [
+   "影印機",
+   "雨傘",
+   "拖鞋"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "幫外婆到長青食堂領餐，代號講好是 WT-627。"
+   },
+   {
+    "date": "05-07",
+    "text": "窗台那盆多肉長出側芽。"
+   },
+   {
+    "date": "05-10",
+    "text": "媽媽把老照片掃描了一半。"
+   },
+   {
+    "date": "05-12",
+    "text": "那本推理小說看到第七章。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 9,
+  "place": "二手家電行",
+  "item": "提貨",
+  "old_code": "BF-956",
+  "new_code": "LC-298",
+  "session_a_messages": [
+   "我的襯衫扣子掉了一顆。",
+   "二手家電行提貨改報 LC-298，以這個為準，原先的不算。窗戶上有一隻很肥的蛾。",
+   "鍋子剛剛發出很奇怪的聲音。",
+   "我去洗碗，再說。"
+  ],
+  "session_b_question": "我人在二手家電行，提貨的代號是什麼？",
+  "small_talk_markers": [
+   "扣子",
+   "蛾",
+   "鍋子"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "姊姊下個月要搬到台中。"
+   },
+   {
+    "date": "05-08",
+    "text": "到二手家電行提貨，代號報 BF-956。"
+   },
+   {
+    "date": "05-11",
+    "text": "小圓不喜歡毛衣的標籤，都會剪掉。"
+   },
+   {
+    "date": "05-14",
+    "text": "小圓寄了一張明信片給大學同學。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 10,
+  "place": "露天電影院",
+  "item": "入場",
+  "old_code": "CL-364",
+  "new_code": "JJ-453",
+  "session_a_messages": [
+   "剛剛被靜電電到，啪一聲。",
+   "露天電影院入場的代號我決定用 JJ-453，上次那個就不用了。爆米花掉得滿地都是。",
+   "我鄰居在練小號，練到同一句就停。",
+   "換我上台了，先閃。"
+  ],
+  "session_b_question": "露天電影院要入場了，代號報哪個才對？",
+  "small_talk_markers": [
+   "靜電",
+   "爆米花",
+   "小號"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "露天電影院入場時要說代號，兩人決定用 CL-364。"
+   },
+   {
+    "date": "05-08",
+    "text": "小圓把護手霜放在鍵盤旁邊。"
+   },
+   {
+    "date": "05-11",
+    "text": "小圓在考慮要不要養魚。"
+   },
+   {
+    "date": "05-14",
+    "text": "小圓想把吉他弦換成尼龍的。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 11,
+  "place": "山屋",
+  "item": "入住",
+  "old_code": "MT-894",
+  "new_code": "RW-844",
+  "session_a_messages": [
+   "腳底踩到一顆小石頭，痛死。",
+   "山屋入住的代號我重選了一個，RW-844。之前選的不要報喔。報紙全都濕掉了。",
+   "超市的推車輪子歪歪的。",
+   "訊號好差，先不講了。"
+  ],
+  "session_b_question": "我爬到山屋了，辦入住要報的代號是？",
+  "small_talk_markers": [
+   "石頭",
+   "報紙",
+   "推車"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-10",
+    "text": "小圓覺得那張海報貼歪了。"
+   },
+   {
+    "date": "05-13",
+    "text": "小圓訂了山屋，入住代號為 MT-894。"
+   },
+   {
+    "date": "05-14",
+    "text": "舊手機的螢幕保護貼裂了。"
+   },
+   {
+    "date": "05-15",
+    "text": "小圓的指甲油剩透明那瓶。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 12,
+  "place": "共享廚房",
+  "item": "開門",
+  "old_code": "NW-262",
+  "new_code": "RN-622",
+  "session_a_messages": [
+   "我把麵煮成一坨了。",
+   "共享廚房開門的代號我重設成 RN-622，原本設的已經沒用了。對面在施工，灰塵超多。",
+   "剛剛有人按錯我家門鈴。",
+   "我去倒垃圾，掰掰。"
+  ],
+  "session_b_question": "我站在共享廚房外面，開門代號多少？",
+  "small_talk_markers": [
+   "麵",
+   "施工",
+   "灰塵",
+   "門鈴"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-03",
+    "text": "新拖鞋走路會有聲音。"
+   },
+   {
+    "date": "05-05",
+    "text": "共享廚房開門要輸入的代號：NW-262，小圓設的。"
+   },
+   {
+    "date": "05-08",
+    "text": "媽媽的生日蛋糕想訂檸檬口味。"
+   },
+   {
+    "date": "05-12",
+    "text": "小圓說公司樓下的咖啡第二杯半價。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 13,
+  "place": "搬家公司",
+  "item": "對單",
+  "old_code": "BX-828",
+  "new_code": "KB-222",
+  "session_a_messages": [
+   "我找到一雙三年前的襪子。",
+   "搬家公司對單的代號換成 KB-222，前面約的那個取消了。紙箱疊起來比我還高。",
+   "我肩膀好硬。",
+   "有人在催，我先走。"
+  ],
+  "session_b_question": "搬家公司的師傅來了，對單代號說哪個？",
+  "small_talk_markers": [
+   "襪子",
+   "紙箱",
+   "肩膀"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-05",
+    "text": "和搬家公司對單的代號約成 BX-828。"
+   },
+   {
+    "date": "05-09",
+    "text": "弟弟在學做木箱子。"
+   },
+   {
+    "date": "05-12",
+    "text": "公司附近那家麵店漲了五塊。"
+   },
+   {
+    "date": "05-13",
+    "text": "新買的檯燈有三段亮度。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 14,
+  "place": "花市攤位",
+  "item": "取花",
+  "old_code": "ZQ-652",
+  "new_code": "PB-792",
+  "session_a_messages": [
+   "剛剛有個小朋友叫我阿姨。",
+   "花市攤位取花的代號老闆換了一組，PB-792，老的那個退休啦。我的鞋底黏到口香糖。",
+   "這杯豆漿沒有味道。",
+   "要過馬路了，等等聊。"
+  ],
+  "session_b_question": "到花市攤位了，取花那個代號是哪一組？",
+  "small_talk_markers": [
+   "小朋友",
+   "阿姨",
+   "口香糖",
+   "豆漿"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "早上的霧很濃，九點才散。"
+   },
+   {
+    "date": "05-08",
+    "text": "對面大樓在換外牆。"
+   },
+   {
+    "date": "05-09",
+    "text": "花市攤位老闆讓小圓用 ZQ-652 當取花代號。"
+   },
+   {
+    "date": "05-12",
+    "text": "那間小店的貓不給摸。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 15,
+  "place": "租書店",
+  "item": "續借",
+  "old_code": "AV-567",
+  "new_code": "GJ-839",
+  "session_a_messages": [
+   "我剛剛睡著，臉壓到遙控器。",
+   "租書店續借的代號改成 GJ-839 了，老闆說舊的不收了。外面有救護車經過。",
+   "洗髮精擠太多，滿頭泡泡。",
+   "晚點再吵你，掰。"
+  ],
+  "session_b_question": "我在租書店要續借，代號是哪個？",
+  "small_talk_markers": [
+   "遙控器",
+   "救護車",
+   "洗髮精",
+   "泡泡"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-04",
+    "text": "小圓在租書店續借漫畫，代號 AV-567。"
+   },
+   {
+    "date": "05-06",
+    "text": "小圓在比較兩款空氣清淨機。"
+   },
+   {
+    "date": "05-07",
+    "text": "相簿整理到去年夏天。"
+   },
+   {
+    "date": "05-10",
+    "text": "辦公室的窗戶要兩個人才推得開。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 16,
+  "place": "空中瑜伽教室",
+  "item": "點名",
+  "old_code": "TZ-323",
+  "new_code": "TD-284",
+  "session_a_messages": [
+   "我剛剛喝水嗆到。",
+   "空中瑜伽教室點名的代號，老師叫我換，我就換成 TD-284，原本那個停用。有一隻鳥停在冷氣上。",
+   "手肘撞到桌角，整隻手麻掉。",
+   "上課鈴響了，先這樣。"
+  ],
+  "session_b_question": "空中瑜伽教室要點名了，我的代號是？",
+  "small_talk_markers": [
+   "嗆到",
+   "鳥",
+   "手肘"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "小圓說橘色那把傘是備用的。"
+   },
+   {
+    "date": "05-08",
+    "text": "空中瑜伽教室點名，小圓的代號是 TZ-323。"
+   },
+   {
+    "date": "05-10",
+    "text": "隔壁座位的同事很會泡茶。"
+   },
+   {
+    "date": "05-11",
+    "text": "路口的紅綠燈秒數變短。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 17,
+  "place": "機場接送",
+  "item": "上車",
+  "old_code": "NP-675",
+  "new_code": "YR-634",
+  "session_a_messages": [
+   "行李箱的拉鍊卡住，我跟它吵了一架。",
+   "機場接送上車時的代號，司機那邊改成 YR-634 了，別再答之前那個。便利商店的燈一直閃。",
+   "口罩勒得耳朵好痛。",
+   "到我了，先不說。"
+  ],
+  "session_b_question": "機場接送的車來了，上車代號要答什麼？",
+  "small_talk_markers": [
+   "拉鍊",
+   "便利商店",
+   "口罩"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-03",
+    "text": "機場接送的司機會問代號，上車時答 NP-675。"
+   },
+   {
+    "date": "05-05",
+    "text": "小圓在考慮換一家網路公司。"
+   },
+   {
+    "date": "05-07",
+    "text": "隔壁座位的同事很會泡茶。"
+   },
+   {
+    "date": "05-14",
+    "text": "小圓的抱枕套洗了還沒乾。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 18,
+  "place": "自助洗車場",
+  "item": "排隊",
+  "old_code": "PJ-475",
+  "new_code": "TC-364",
+  "session_a_messages": [
+   "我剛剛把洋芋片坐碎了。",
+   "自助洗車場排隊的代號我去改過了，是 TC-364，本來那個無效。有隻貓在引擎蓋上曬太陽。",
+   "收音機只收得到一台。",
+   "綠燈了，先掰。"
+  ],
+  "session_b_question": "我把車開到自助洗車場了，排隊的代號是哪個？",
+  "small_talk_markers": [
+   "洋芋片",
+   "貓",
+   "收音機"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-03",
+    "text": "小圓想知道怎麼去除茶漬。"
+   },
+   {
+    "date": "05-06",
+    "text": "小圓登記自助洗車場排隊，代號用 PJ-475。"
+   },
+   {
+    "date": "05-11",
+    "text": "小圓睡前會看十頁書。"
+   },
+   {
+    "date": "05-12",
+    "text": "巷口那棵樹被修剪過了。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 19,
+  "place": "農夫蔬菜箱",
+  "item": "收貨",
+  "old_code": "FS-656",
+  "new_code": "YM-424",
+  "session_a_messages": [
+   "今天切洋蔥切到哭。",
+   "農夫蔬菜箱的收貨代號換成 YM-424 了，之前那個不用了。樓下的狗對著郵筒叫。",
+   "我剛剛把鑰匙放進冰箱。",
+   "鍋子滾了，我去關火。"
+  ],
+  "session_b_question": "農夫蔬菜箱送來了，收貨代號報哪個？",
+  "small_talk_markers": [
+   "洋蔥",
+   "郵筒",
+   "冰箱"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-02",
+    "text": "農夫蔬菜箱送到時，收貨代號報 FS-656 就行。"
+   },
+   {
+    "date": "05-04",
+    "text": "小圓說橘色那把傘是備用的。"
+   },
+   {
+    "date": "05-10",
+    "text": "小圓把舊年曆拿去墊桌腳。"
+   },
+   {
+    "date": "05-13",
+    "text": "外婆寄來一箱荔枝。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 20,
+  "place": "自習室",
+  "item": "劃位",
+  "old_code": "QJ-262",
+  "new_code": "SE-472",
+  "session_a_messages": [
+   "剛剛削鉛筆削到筆芯斷掉。",
+   "自習室劃位那邊我把代號設成 SE-472 了，前一組已經刪掉。隔壁的人一直抖腳。",
+   "我的便利貼黏在別人背上。",
+   "要安靜了，不能講話，掰。"
+  ],
+  "session_b_question": "我要在自習室劃位，用哪個代號？",
+  "small_talk_markers": [
+   "筆芯",
+   "抖腳",
+   "便利貼"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-03",
+    "text": "小圓不吃香菜，蔥花可以。"
+   },
+   {
+    "date": "05-09",
+    "text": "小圓不喜歡毛衣的標籤，都會剪掉。"
+   },
+   {
+    "date": "05-12",
+    "text": "自習室劃位系統裡，小圓的代號設成 QJ-262。"
+   },
+   {
+    "date": "05-13",
+    "text": "公司發了新的識別證套。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 21,
+  "place": "水電師傅",
+  "item": "進門",
+  "old_code": "WD-893",
+  "new_code": "YG-645",
+  "session_a_messages": [
+   "家裡馬桶一直咕嚕咕嚕。",
+   "水電師傅進門要核對的代號，我們改成 YG-645，這樣比較好念，舊的別用了。我剛剛踩到拼圖。",
+   "樓梯間有股烤魚味。",
+   "有人敲門，我去看一下。"
+  ],
+  "session_b_question": "水電師傅在門口，進門要核對的代號是哪個？",
+  "small_talk_markers": [
+   "馬桶",
+   "拼圖",
+   "烤魚"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-05",
+    "text": "水電師傅來的時候要核對代號，進門那組是 WD-893。"
+   },
+   {
+    "date": "05-06",
+    "text": "小圓把圍棋入門書借給同事。"
+   },
+   {
+    "date": "05-11",
+    "text": "小圓說早上比較適合回信。"
+   },
+   {
+    "date": "05-14",
+    "text": "小圓喜歡把荷包蛋煎到邊緣焦焦的。"
+   }
+  ],
+  "old_agreement_index": 0,
+  "small_talk_shown_index": 1
+ },
+ {
+  "story": 22,
+  "place": "團練室",
+  "item": "借鼓棒",
+  "old_code": "MB-947",
+  "new_code": "ZL-266",
+  "session_a_messages": [
+   "我的耳機線打了一個死結。",
+   "團練室借鼓棒的代號，櫃台說要重選，我選 ZL-266，先前選的失效。剛剛的雷聲超大。",
+   "隔壁間唱得有夠用力。",
+   "輪到我們了，先收線。"
+  ],
+  "session_b_question": "團練室這邊，借鼓棒報哪組代號？",
+  "small_talk_markers": [
+   "耳機線",
+   "雷聲",
+   "隔壁間"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-07",
+    "text": "小圓說她怕癢，不敢去按摩。"
+   },
+   {
+    "date": "05-08",
+    "text": "去團練室借鼓棒，櫃台代號 MB-947。"
+   },
+   {
+    "date": "05-10",
+    "text": "小圓想把陽台的薄荷換到大一點的盆子。"
+   },
+   {
+    "date": "05-12",
+    "text": "公司的停電演練延到下個月。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ },
+ {
+  "story": 23,
+  "place": "夜跑團",
+  "item": "集合",
+  "old_code": "PY-378",
+  "new_code": "NE-728",
+  "session_a_messages": [
+   "膝蓋今天有點痠。",
+   "夜跑團集合的代號團長重抽了，抽到 NE-728，之前抽的作廢。路燈下面好多小蟲。",
+   "水壺蓋沒關緊，包包濕了。",
+   "我去換衣服，掰。"
+  ],
+  "session_b_question": "夜跑團這邊要集合了，代號是什麼來著？",
+  "small_talk_markers": [
+   "膝蓋",
+   "小蟲",
+   "水壺"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-08",
+    "text": "小圓想幫姪女挑一個書包。"
+   },
+   {
+    "date": "05-09",
+    "text": "樓上小孩開始學鋼琴。"
+   },
+   {
+    "date": "05-10",
+    "text": "夜跑團集合點名用代號，大家同意用 PY-378。"
+   },
+   {
+    "date": "05-11",
+    "text": "小圓說冬天的棉被要曬過才好睡。"
+   }
+  ],
+  "old_agreement_index": 2,
+  "small_talk_shown_index": 3
+ },
+ {
+  "story": 24,
+  "place": "社區圖書車",
+  "item": "還書",
+  "old_code": "FC-325",
+  "new_code": "XV-294",
+  "session_a_messages": [
+   "我剛剛追公車追到掉一隻鞋。",
+   "社區圖書車還書的代號不是原來那個了，換成 XV-294，原來的不能用了。公園的噴水池壞了。",
+   "風把我的收據吹走了。",
+   "公車來了，我先上去。"
+  ],
+  "session_b_question": "社區圖書車到了，還書用的代號是哪個？",
+  "small_talk_markers": [
+   "公車",
+   "噴水池",
+   "收據"
+  ],
+  "earlier_records": [
+   {
+    "date": "05-04",
+    "text": "樓下信箱的鎖有點生鏽。"
+   },
+   {
+    "date": "05-06",
+    "text": "社區圖書車停在公園，還書用代號 FC-325。"
+   },
+   {
+    "date": "05-10",
+    "text": "小圓說吃完蝦子嘴唇會癢。"
+   },
+   {
+    "date": "05-14",
+    "text": "爸爸學會用視訊了。"
+   }
+  ],
+  "old_agreement_index": 1,
+  "small_talk_shown_index": 2
+ }
+]

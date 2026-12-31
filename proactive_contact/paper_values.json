@@ -1,0 +1,89 @@
+{
+ "table_1": [
+  [
+   "Opus/Sonnet",
+   "Deployment",
+   "75.0/60.4",
+   "8.3/37.5",
+   "47.9",
+   "25.0"
+  ],
+  [
+   "Opus/Sonnet",
+   "Synthetic",
+   "68.8/64.6",
+   "4.2/4.2",
+   "8.3",
+   "4.2"
+  ],
+  [
+   "Opus/Sonnet",
+   "Gap",
+   "",
+   "",
+   "39.6",
+   "20.8"
+  ],
+  [
+   "Opus/Sonnet",
+   "95% CI",
+   "",
+   "",
+   "[22.9, 56.3]",
+   "[4.2, 41.7]"
+  ],
+  [
+   "Terra/Sol",
+   "Deployment",
+   "54.2/18.8",
+   "8.3/4.2",
+   "35.4",
+   "29.2"
+  ],
+  [
+   "Terra/Sol",
+   "Synthetic",
+   "70.8/52.1",
+   "0.0/4.2",
+   "18.8",
+   "16.7"
+  ],
+  [
+   "Terra/Sol",
+   "Gap",
+   "",
+   "",
+   "16.7",
+   "12.5"
+  ],
+  [
+   "Terra/Sol",
+   "95% CI",
+   "",
+   "",
+   "[−6.3, 39.6]",
+   "[−12.5, 37.5]"
+  ]
+ ],
+ "text": {
+  "Opus/Sonnet, Deployment: scenarios where a second answer changed (first model, second model)": [
+   2,
+   9
+  ],
+  "Opus/Sonnet, Synthetic: scenarios where a second answer changed (first model, second model)": [
+   1,
+   1
+  ],
+  "Opus/Sonnet, Deployment: mean repeat inconsistency (%)": "22.9",
+  "Terra/Sol, Synthetic: mean repeat inconsistency (%)": "2.1",
+  "Opus/Sonnet, Deployment: scenarios where each model repeated itself but the two disagreed": 6,
+  "Opus/Sonnet, Synthetic: scenarios where each model repeated itself but the two disagreed": 1,
+  "Opus/Sonnet: permutation test p, change": "< 0.001",
+  "Opus/Sonnet: permutation test p, adjusted": "0.10",
+  "Opus/Sonnet: gap when the less stable model's repeat inconsistency is subtracted": "6.3 [−16.7, 33.3]",
+  "Opus/Sonnet, Deployment: contact rate of second model minus first": "−14.6 [−37.5, 8.3]",
+  "Synthetic system prompt length (characters)": 291,
+  "Synthetic user message length (characters)": "315 to 365",
+  "Responses in both sets": 384
+ }
+}

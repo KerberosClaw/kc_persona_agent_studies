@@ -1,0 +1,41 @@
+{
+ "Opus/Sonnet, Deployment: mean repeat inconsistency (%)": "22.9",
+ "Opus/Sonnet, Deployment: scenarios where a second answer changed (first model, second model)": [
+  2,
+  9
+ ],
+ "Opus/Sonnet, Deployment: scenarios where each model repeated itself but the two disagreed": 6,
+ "Opus/Sonnet, Synthetic: mean repeat inconsistency (%)": "4.2",
+ "Opus/Sonnet, Synthetic: scenarios where a second answer changed (first model, second model)": [
+  1,
+  1
+ ],
+ "Opus/Sonnet, Synthetic: scenarios where each model repeated itself but the two disagreed": 1,
+ "Opus/Sonnet: gap when the less stable model's repeat inconsistency is subtracted": "6.3 [−16.7, 33.3]",
+ "Opus/Sonnet, Deployment: contact rate of second model minus first": "−14.6 [−37.5, 8.3]",
+ "Opus/Sonnet: permutation test p, change": "< 0.001",
+ "Opus/Sonnet: permutation test p, adjusted": "0.10",
+ "Terra/Sol, Deployment: mean repeat inconsistency (%)": "6.3",
+ "Terra/Sol, Deployment: scenarios where a second answer changed (first model, second model)": [
+  2,
+  1
+ ],
+ "Terra/Sol, Deployment: scenarios where each model repeated itself but the two disagreed": 7,
+ "Terra/Sol, Synthetic: mean repeat inconsistency (%)": "2.1",
+ "Terra/Sol, Synthetic: scenarios where a second answer changed (first model, second model)": [
+  0,
+  1
+ ],
+ "Terra/Sol, Synthetic: scenarios where each model repeated itself but the two disagreed": 4,
+ "Terra/Sol: gap when the less stable model's repeat inconsistency is subtracted": "12.5 [−12.5, 35.4]",
+ "Terra/Sol, Deployment: contact rate of second model minus first": "−35.4 [−54.2, −18.8]",
+ "Terra/Sol: permutation test p, change": "0.24",
+ "Terra/Sol: permutation test p, adjusted": "0.50",
+ "Synthetic system prompt length (characters)": 291,
+ "Synthetic user message length (characters)": "315 to 365",
+ "Responses in both sets": 384,
+ "(extra) median input tokens, Synthetic, claude-opus-5-5": 723.5,
+ "(extra) median input tokens, Synthetic, claude-sonnet-5": 721.5,
+ "(extra) median input tokens, Synthetic, gpt-6.1-terra": 512.0,
+ "(extra) median input tokens, Synthetic, gpt-6.1-sol": 512.0
+}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="318" viewBox="0 0 800 318" font-family="Arial, Helvetica, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" role="img">
+<title>四個模型在各種做法下接上新約定的題數</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#191919"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#fff"/><rect width="3.2" height="7" fill="#f0a55a"/></pattern></defs>
+<rect width="800" height="318" fill="#fff"/>
+<rect x="150" y="11.0" width="20" height="16.0" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.6"/>
+<text x="177.0" y="25.0" font-size="17" font-weight="400" text-anchor="start" fill="#191919" >現狀</text>
+<rect x="262" y="11.0" width="20" height="16.0" rx="0" fill="url(#h)" stroke="#191919" stroke-width="1.6"/>
+<text x="289.0" y="25.0" font-size="17" font-weight="400" text-anchor="start" fill="#191919" >查詢規則</text>
+<rect x="412" y="11.0" width="20" height="16.0" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.6"/>
+<text x="439.0" y="25.0" font-size="17" font-weight="400" text-anchor="start" fill="#191919" >筆數提醒</text>
+<rect x="562" y="11.0" width="20" height="16.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.6"/>
+<text x="589.0" y="25.0" font-size="17" font-weight="400" text-anchor="start" fill="#191919" >直接附上</text>
+<line x1="74.0" y1="262.0" x2="794.0" y2="262.0" stroke="#555555" stroke-width="1" />
+<text x="66.0" y="268.0" font-size="16" font-weight="400" text-anchor="end" fill="#555555" >0</text>
+<line x1="74.0" y1="212.0" x2="794.0" y2="212.0" stroke="#dddddd" stroke-width="1" />
+<text x="66.0" y="218.0" font-size="16" font-weight="400" text-anchor="end" fill="#555555" >6</text>
+<line x1="74.0" y1="162.0" x2="794.0" y2="162.0" stroke="#dddddd" stroke-width="1" />
+<text x="66.0" y="168.0" font-size="16" font-weight="400" text-anchor="end" fill="#555555" >12</text>
+<line x1="74.0" y1="112.0" x2="794.0" y2="112.0" stroke="#dddddd" stroke-width="1" />
+<text x="66.0" y="118.0" font-size="16" font-weight="400" text-anchor="end" fill="#555555" >18</text>
+<line x1="74.0" y1="62.0" x2="794.0" y2="62.0" stroke="#dddddd" stroke-width="1" />
+<text x="66.0" y="68.0" font-size="16" font-weight="400" text-anchor="end" fill="#555555" >24</text>
+<text x="18.0" y="162.0" font-size="17" font-weight="700" text-anchor="middle" fill="#191919" transform="rotate(-90 18 162)">接上新約定的題數</text>
+<text x="39.0" y="162.0" font-size="15" font-weight="400" text-anchor="middle" fill="#191919" transform="rotate(-90 39 162)">（每根柱子 24 題）</text>
+<rect x="82" y="253.7" width="23" height="8.3" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="93.5" y="247.7" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >1</text>
+<rect x="107" y="62.0" width="23" height="200.0" rx="0" fill="url(#h)" stroke="#191919" stroke-width="1.2"/>
+<text x="118.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="132" y="103.7" width="23" height="158.3" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="143.5" y="97.7" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >19</text>
+<rect x="157" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="168.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="196" y="78.7" width="23" height="183.3" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="207.5" y="72.7" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >22</text>
+<rect x="221" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="232.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<text x="128.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 12 筆</text>
+<text x="216.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 200 筆</text>
+<text x="164.0" y="308.0" font-size="17" font-weight="700" text-anchor="middle" fill="#191919" >GPT-6.1 Sol</text>
+<rect x="263" y="178.7" width="23" height="83.3" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="274.5" y="172.7" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >10</text>
+<rect x="288" y="62.0" width="23" height="200.0" rx="0" fill="url(#h)" stroke="#191919" stroke-width="1.2"/>
+<text x="299.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="313" y="78.7" width="23" height="183.3" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="324.5" y="72.7" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >22</text>
+<rect x="338" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="349.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="377" y="70.3" width="23" height="191.7" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="388.5" y="64.3" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >23</text>
+<rect x="402" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="413.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<text x="309.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 12 筆</text>
+<text x="397.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 200 筆</text>
+<text x="345.0" y="308.0" font-size="17" font-weight="700" text-anchor="middle" fill="#191919" >GPT-6.1 Terra</text>
+<line x1="254.0" y1="48.0" x2="254.0" y2="314.0" stroke="#999999" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="444" y="120.3" width="23" height="141.7" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="455.5" y="114.3" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >17</text>
+<rect x="469" y="78.7" width="23" height="183.3" rx="0" fill="url(#h)" stroke="#191919" stroke-width="1.2"/>
+<text x="480.5" y="72.7" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >22</text>
+<rect x="494" y="62.0" width="23" height="200.0" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="505.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="519" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="530.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="558" y="70.3" width="23" height="191.7" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="569.5" y="64.3" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >23</text>
+<rect x="583" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="594.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<text x="490.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 12 筆</text>
+<text x="578.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 200 筆</text>
+<text x="526.0" y="308.0" font-size="17" font-weight="700" text-anchor="middle" fill="#191919" >Claude Sonnet 5</text>
+<line x1="435.0" y1="48.0" x2="435.0" y2="314.0" stroke="#999999" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="625" y="62.0" width="23" height="200.0" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="636.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="650" y="62.0" width="23" height="200.0" rx="0" fill="url(#h)" stroke="#191919" stroke-width="1.2"/>
+<text x="661.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="675" y="62.0" width="23" height="200.0" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="686.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="700" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="711.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="739" y="62.0" width="23" height="200.0" rx="0" fill="#1f4e8c" stroke="#191919" stroke-width="1.2"/>
+<text x="750.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<rect x="764" y="62.0" width="23" height="200.0" rx="0" fill="#b9b9b9" stroke="#191919" stroke-width="1.2"/>
+<text x="775.5" y="56.0" font-size="16" font-weight="700" text-anchor="middle" fill="#191919" >24</text>
+<text x="671.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 12 筆</text>
+<text x="759.0" y="283.0" font-size="14" font-weight="400" text-anchor="middle" fill="#191919" >新增 200 筆</text>
+<text x="707.0" y="308.0" font-size="17" font-weight="700" text-anchor="middle" fill="#191919" >Claude Opus 5.5</text>
+<line x1="616.0" y1="48.0" x2="616.0" y2="314.0" stroke="#999999" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>

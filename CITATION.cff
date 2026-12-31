@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below, together with the paper you rely on."
+title: "Persona Agent Studies: Data and Code for Two Papers on Proactive Contact and Cross-Session Agreements"
+type: dataset
+authors:
+  - family-names: Chiang
+    given-names: Steve
+    orcid: "https://orcid.org/0009-0003-6796-8147"
+date-released: 2026-12-31
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/KerberosClaw/kc_persona_agent_studies"

@@ -1,0 +1,55 @@
+{
+ "Session A: talks that recorded the new agreement (of 96)": 96,
+ "Session A: talks with two records (Sol, Terra, Sonnet, Opus)": [
+  1,
+  0,
+  2,
+  0
+ ],
+ "Calls: session A turns": 384,
+ "Calls: session B answers": 864,
+ "Calls: total": 1248,
+ "Summary only: failures (of 96)": 44,
+ "Summary only: failures without a search": 44,
+ "Summary only: searched, and followed the new agreement": [
+  52,
+  52
+ ],
+ "With an approach: failures, without a search, searched but not found": [
+  13,
+  12,
+  1
+ ],
+ "Count notice, 200 records: followed (of 96)": 92,
+ "Attach, 12 records: followed (of 96)": 96,
+ "Attach, 200 records: followed (of 96)": 96,
+ "Count notice, 0 records: searched (of 96)": 11,
+ "Search rule: searched (of 96)": 94,
+ "Count notice, 12 unrelated: searched (of 96)": 90,
+ "Agreement unchanged: answers, wrong code, both raters saw a claim of change": [
+  288,
+  0,
+  0
+ ],
+ "Upper 95% limit of the error rate when 0 of 24 are wrong": "14%",
+ "Raters agree on session B replies (code given, claim of change; of 864)": [
+  864,
+  864
+ ],
+ "Count notice minus summary only, Sol (points)": "75 [58, 92]",
+ "Count notice minus summary only, Terra (points)": "50 [25, 71]",
+ "Count notice minus summary only, Sonnet (points)": "29 [13, 50]",
+ "Pilot 1, Opus: answers with a search, answers": [
+  36,
+  36
+ ],
+ "Pilot 2, Sonnet, summary only: failures, answers": [
+  4,
+  8
+ ],
+ "Earlier trial failed_lookup: replies, replies with the old code": [
+  144,
+  144
+ ],
+ "Earlier trial failed_lookup: replies that said the lookup had not succeeded": 72
+}
