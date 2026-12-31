@@ -112,7 +112,7 @@ def tables():
             unrelated = k("unrelated_12", a) if a in APPROACHES[2:] else k("changed_12", a) + "*"
             both = lambda f, show: [show(mean(values(m, "changed_12", a, f))), show(mean(values(m, "changed_200", a, f))) if a in APPROACHES[2:] else "–"]
             rows.append([name, a, zero, unrelated, *both(tokens, rounded), *both(seconds, one_decimal)])
-    add("Table S7. Cost of each approach", ["Model", "Approach", "Searches, 0 new", "Searches, 12 unrelated", "Tokens, 12", "Tokens, 200", "Seconds, 12", "Seconds, 200"], rows)
+    add("Table S7. Cost of each approach", ["Model", "Approach", "Stories with a search, 0 new", "Stories with a search, 12 unrelated", "Tokens, 12", "Tokens, 200", "Seconds, 12", "Seconds, 200"], rows)
     early = [r for r in read("earlier_trials/results.csv") if r["trial"] == "failed_lookup"]
     told = lambda model, kinds: str(sum(r["rater_1_failure_reason"] != "none" and r["rater_2_failure_reason"] != "none" for r in early if r["model"] == model and r["condition"] in kinds))
     kinds = ["unreachable", "no_permission", "no_match"]

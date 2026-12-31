@@ -9,15 +9,15 @@ That is one of two everyday problems studied here, both about personal AI agents
 | Folder | Paper | Question |
 |---|---|---|
 | [`proactive_contact/`](proactive_contact/) | *Do Synthetic Tests Understate the Effect of Replacing a Model? A Case Study of Proactive Contact in AI Agents* | If you replace the model behind an agent, do short, self-written test cases show how much its decisions to message the user will change? |
-| [`cross_session/`](cross_session/) | 〈新約定已經寫下，代理會去查嗎？以跨對話的個人代理為例〉 (in Chinese; roughly, *The New Agreement Is Written Down. Will the Agent Look It Up?*) | If a user changes an agreement in one conversation, does the same agent follow it in another, and what helps? |
+| [`cross_session/`](cross_session/) | *The New Agreement Is Written Down. Will the Agent Look It Up? A Study of Personal Agents Across Conversations* | If a user changes an agreement in one conversation, does the same agent follow it in another, and what helps? |
 
 The papers are not public yet; links will be added here when they are.
 
 ## Main findings
 
-**Proactive contact.** Given the same scenario, Claude Opus 5.5 and Claude Sonnet 5 made different decisions 8.3% of the time in 24 synthetic scenarios and 47.9% of the time in 24 scenarios recorded in actual use. Part of that gap appears because a model may also change its own answer when asked again; after adjusting for this, the gap falls from 39.6 to 20.8 percentage points and the evidence is weaker. For GPT-6.1 Terra and GPT-6.1 Sol, the direction is the same but the difference between the two sets is uncertain.
+**Proactive contact.** Given the same scenario, Claude Opus 5.5 and Claude Sonnet 5 made different decisions 8.3% of the time in 24 synthetic scenarios and 47.9% of the time in 24 scenarios recorded in actual use. Part of that gap appears because a model may also change its own answer when asked again; after adjusting for this, the gap falls from 39.6 to 20.8 percentage points and the evidence is weaker. For GPT-6.1 Terra and GPT-6.1 Sol, the direction is the same but the difference between the two sets is uncertain. This is an exploratory comparison of two different sets of inputs, not an estimate of a causal effect.
 
-**Cross-session agreements.** Four models wrote the new agreement into the shared records every time. With only an old summary at hand, the second conversation still gave the old answer in 44 of 96 cases, always because it had not searched the records. Opus 5.5 searched, and answered correctly, every time. Attaching the new records worked in every case. Saying only how many records were new helped the three models that had failed, but not always enough. Compared with attaching the new records, it saved tokens only when there were many of them.
+**Cross-session agreements.** Four models wrote the new agreement into the shared records every time. With only an old summary at hand, the second conversation still gave the old answer in 44 of 96 cases, and it had not searched the records in any of them. Opus 5.5 searched, and answered correctly, every time. Attaching the new records worked in every case. Saying only how many records were new helped the three models that had failed, but not always enough. Compared with attaching the new records, it saved tokens only when there were many of them.
 
 ## Recompute the results
 

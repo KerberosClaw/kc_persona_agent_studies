@@ -65,7 +65,7 @@ Numbering follows the paper. [ ] = 95% interval; * = taken from the changed_12 r
 
 ## Table S7. Cost of each approach
 
-| Model | Approach | Searches, 0 new | Searches, 12 unrelated | Tokens, 12 | Tokens, 200 | Seconds, 12 | Seconds, 200 |
+| Model | Approach | Stories with a search, 0 new | Stories with a search, 12 unrelated | Tokens, 12 | Tokens, 200 | Seconds, 12 | Seconds, 200 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sol | summary_only | 1* | 1* | 595 | – | 4.4 | – |
 | Sol | search_rule | 24* | 24* | 1,342 | – | 6.3 | – |
