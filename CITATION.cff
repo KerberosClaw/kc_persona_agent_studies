@@ -11,3 +11,22 @@ license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/KerberosClaw/kc_persona_agent_studies"
+references:
+  - type: article
+    title: "Do Synthetic Tests Understate the Effect of Replacing a Model? A Case Study of Proactive Contact in AI Agents"
+    authors:
+      - family-names: Chiang
+        given-names: Steve
+        orcid: "https://orcid.org/0009-0003-6796-8147"
+    year: 2026
+    doi: 10.5281/zenodo.25824574
+    notes: Preprint
+  - type: article
+    title: "The New Agreement Is Written Down. Will the Agent Look It Up? A Study of Personal Agents Across Conversations"
+    authors:
+      - family-names: Chiang
+        given-names: Steve
+        orcid: "https://orcid.org/0009-0003-6796-8147"
+    year: 2026
+    doi: 10.5281/zenodo.25824580
+    notes: Preprint
