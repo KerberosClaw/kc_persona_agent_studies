@@ -4,7 +4,7 @@
 
 I keep a few long-running AI agents around, and two things about them started to annoy me.
 
-First, I moved one of them to a cheaper model to save money, and it began to message me less. Second, I changed an agreement with an agent in one conversation. It dutifully wrote the change down. Then, in another conversation, it gave me the old answer with full confidence and never looked at its own records.
+First, I moved one of them to a smaller model. It was faster, it used fewer resources, and I felt I was personally saving the polar bears. Then it began to message me less. Second, I changed an agreement with an agent in one conversation. It dutifully wrote the change down. Then, in another conversation, it gave me the old answer with full confidence and never looked at its own records.
 
 A reasonable person would complain and move on. I complained, ran experiments, and wrote two papers. The data, prompts and code are all here.
 
