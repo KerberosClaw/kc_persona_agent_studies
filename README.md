@@ -11,7 +11,7 @@ That is one of two everyday problems studied here, both about personal AI agents
 | [`proactive_contact/`](proactive_contact/) | *Do Synthetic Tests Understate the Effect of Replacing a Model? A Case Study of Proactive Contact in AI Agents* | If you replace the model behind an agent, do short, self-written test cases show how much its decisions to message the user will change? |
 | [`cross_session/`](cross_session/) | *The New Agreement Is Written Down. Will the Agent Look It Up? A Study of Personal Agents Across Conversations* | If a user changes an agreement in one conversation, does the same agent follow it in another, and what helps? |
 
-The papers are not public yet; links will be added here when they are.
+Papers (English, version of record): [Proactive Contact](https://doi.org/10.5281/zenodo.25824574) and [Cross-Session Agreements](https://doi.org/10.5281/zenodo.25824580), both on Zenodo. Chinese versions are in [`papers/`](papers/); if they differ, the English version applies. Neither paper has been peer reviewed.
 
 ## Main findings
 
