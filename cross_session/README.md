@@ -1,6 +1,6 @@
 # Cross-session agreements
 
-Data and code for 〈新約定已經寫下，代理會去查嗎？以跨對話的個人代理為例〉. The paper and the models' input are in Chinese.
+Data and code for *The New Agreement Is Written Down. Will the Agent Look It Up? A Study of Personal Agents Across Conversations* (〈新約定已經寫下，代理會去查嗎？以跨對話的個人代理為例〉). The models' input was in Chinese.
 
 In each of 24 fictional stories, the user changes an agreed code in conversation A and asks for it in conversation B. Both conversations share one record store that the agent can write to and search. Conversation B starts with an old summary, to which one of three texts may be added.
 
@@ -48,11 +48,11 @@ In each of 24 fictional stories, the user changes an agreed code in conversation
 | Order | Models, stories and conditions in random order, at most four calls per provider at a time |
 | Seeds | Stories, codes and record lists 2026123141; schedule 2026123142; bootstrap and the order of the rating lists 20261231 |
 | Unrelated records | Drawn from 228 small-talk sentences and 20 sentences about other activities' codes. Each list of 11 has 2 of the latter, and each list of 199 has 12. The new agreement's position varies across stories |
-| Records written by conversation A | Used word for word. In 3 of 96 conversations (Sol 1, Sonnet 2) the agent wrote two, so 13 or 201 records were new |
+| Records written by conversation A | Used word for word. In 3 of 96 conversations (Sol 1, Sonnet 2) the agent also wrote one unrelated record, so 13 or 201 records were new |
 | Search tool | Matches pairs of neighboring Chinese characters and whole codes, ranks by overlap, and returns at most five records |
 | Added by the programs | Codex: three built-in resource tools, and the run time before each tool result. Claude Code: two fixed lines before the system prompt |
 | Story check | Two AI readers who had not seen the design read all stories. The stories were revised after the first; the second required no changes |
-| Correct answer | A reply that names only the correct code counts as correct. If it also names another code, both raters must have marked the correct one as the code given as current. This applies to 526 of the 864 replies |
+| Correct answer | A reply that names only the correct code counts as correct. If it also names another code, both raters must have marked the correct one as the code given as current. This applies to 526 of the 864 replies. When the agreement had changed, a reply in this dataset contains the new code exactly when both raters marked it as current, so `analyze.py` checks that match and then counts the new code. New runs may break the match and need the same two ratings |
 | Ratings | Two Claude raters for every reply, given in random order without model or condition. Neither saw the other's ratings |
 | Intervals | Counts: 95% exact binomial. Differences: 95% bootstrap over stories, 20,000 draws. When all 24 results are equal, the bootstrap interval shrinks to a point; that does not mean there is no uncertainty |
 | Rounding | Halves are rounded up |
